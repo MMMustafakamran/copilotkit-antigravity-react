@@ -1,0 +1,962 @@
+{
+ "framework": "Google Antigravity",
+ "ui": "react",
+ "repo": "copilotkit-antigravity-react",
+ "docBase": "https://docs.copilotkit.ai/google-antigravity/",
+ "versions": {
+  "@copilotkit/react-core": "1.90.0",
+  "@copilotkit/runtime": "1.90.0",
+  "@ag-ui/client": "1.0.5",
+  "next": "16.4.5",
+  "react": "19.3.0",
+  "google-antigravity": "0.1.24",
+  "ag-ui-antigravity": "0.2.1"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Quickstart",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "quickstart",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    40
+   ],
+   "notes": [
+    "Note: copilotkit init --framework antigravity fails; copy the starter from the repo.",
+    "Note: main.py never loads .env; start it with uv run --env-file .env."
+   ],
+   "links": [
+    {
+     "clip": "NTG-react-01-Quickstart",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-chat",
+   "label": "CopilotChat",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/chat",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    52
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-11-CopilotChat",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-sidebar",
+   "label": "CopilotSidebar",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/sidebar",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    53
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-12-CopilotSidebar",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-popup",
+   "label": "CopilotPopup",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/popup",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    54
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-13-CopilotPopup",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "chat-controls",
+   "label": "Open, close, and feedback",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/chat-controls",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    55
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-14-ChatControls",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "clf-css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    56,
+    57
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-32-CSSCustomization",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "clf-slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    59
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-33-Slots",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "clf-markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-34-MarkdownRendering",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "clf-headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    60
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-35-HeadlessUI",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "clf-reasoning-messages",
+   "label": "Reasoning Messages",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/reasoning-messages",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    61
+   ],
+   "notes": [
+    "Issue: no reasoning message renders; the page never says which Gemini model or setting gives reasoning."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat​",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    62
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-19-MultimodalAttachments",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat​",
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    63
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-20-Voice",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "reasoning",
+   "label": "Reasoning",
+   "kind": "guide",
+   "group": "Chat​",
+   "child": true,
+   "docPath": "generative-ui/reasoning",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    64
+   ],
+   "notes": [
+    "Issue: no reasoning block renders; useReasoningCustomSuggestions is never defined."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    67
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-22-ThreadsDrawer",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    69
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-23-HeadlessThreads",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics​",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-02-FrontendTools",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "gen-ui-tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    78,
+    101
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-15-ComponentsAsTools",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    36
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-05-ToolRendering",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "components",
+   "label": "Components and Surfaces",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    41,
+    42
+   ],
+   "notes": [
+    "Issue: only a BuiltInAgent setup is shown; with Antigravity no component renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    87,
+    88
+   ],
+   "notes": [
+    "Issue: the agent calls render_ui but nothing renders, in the page or the chat."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    89
+   ],
+   "notes": [
+    "Issue: no Antigravity setup on the page; no catalog component renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    90
+   ],
+   "notes": [
+    "Issue: no standard component renders; the reply is text only."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-state-and-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    91,
+    92
+   ],
+   "notes": [
+    "Issue: no Antigravity setup on the page; no product card renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/theming",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    94
+   ],
+   "notes": [
+    "Issue: nothing renders (render_ui has no renderer), so the theme can't be seen."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/transports",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    95,
+    96
+   ],
+   "notes": [
+    "Issue: only a LangGraph middleware setup; with Antigravity no generated UI shows."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    97,
+    98
+   ],
+   "notes": [
+    "Issue: no a2ui block renders; the page never says how to pass context to Antigravity."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "gui-from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "child": true,
+   "docPath": "generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    99,
+    100
+   ],
+   "notes": [
+    "Issue: render_ui renders nothing on Antigravity; no Airport/Arrow UI."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    71,
+    103
+   ],
+   "notes": [
+    "Issue: no dashboard renders, agent errors out or dumps raw JSON."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui-dynamic-schema",
+   "label": "Dynamic Schema",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui/dynamic-schema",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    72
+   ],
+   "notes": [
+    "Issue: no dashboard renders, just an A2UI render error (reading 'map')."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui-fixed-schema",
+   "label": "Fixed Schema",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui/fixed-schema",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    73
+   ],
+   "notes": [
+    "Issue: the flight card renders empty, no airline, airports or price."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui-styling",
+   "label": "Styling",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui/styling",
+   "reachable": "in-content",
+   "status": "❌",
+   "findings": [
+    104
+   ],
+   "notes": [
+    "Issue: themed flight card renders empty, no airline, airports or price."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui-advanced",
+   "label": "Advanced",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui/advanced",
+   "reachable": "in-content",
+   "status": "❌",
+   "findings": [
+    105
+   ],
+   "notes": [
+    "Issue: no dashboard renders, A2UI render error reading 'map'."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "json-render",
+   "label": "JSON Render",
+   "kind": "guide",
+   "group": "Declarative​",
+   "child": true,
+   "docPath": "generative-ui/json-render",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    74
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-40-JSONRender",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "hashbrown",
+   "label": "Hashbrown",
+   "kind": "guide",
+   "group": "Declarative​",
+   "child": true,
+   "docPath": "generative-ui/hashbrown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    75
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-41-Hashbrown",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    44
+   ],
+   "notes": [
+    "Note: the Intelligence example uses a BuiltInAgent, not Antigravity."
+   ],
+   "links": [
+    {
+     "clip": "NTG-react-07-McpApps",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-42-OpenGenerativeUI",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    24,
+    25
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-04-SharedState",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "rendering-in-app",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    79,
+    80
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-16-RenderingInApp",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    81,
+    82,
+    83
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-17-AgentReadonlyContext",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    47
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-03-HumanInTheLoop",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "use-interrupt",
+   "label": "useInterrupt",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: not available, the page says Google Antigravity doesn't support it."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: not available, the page says Google Antigravity doesn't support it."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    84,
+    85,
+    86
+   ],
+   "notes": [
+    "Note: only the useHumanInTheLoop card works; useInterrupt has no Antigravity backend."
+   ],
+   "links": [
+    {
+     "clip": "NTG-react-18-GovernedActions",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity​",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    33
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "NTG-react-09-WebMCP",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-Agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    27,
+    49
+   ],
+   "notes": [
+    "Note: install step leaves out httpx."
+   ],
+   "links": [
+    {
+     "clip": "NTG-react-08-SubAgents",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    35
+   ],
+   "notes": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "links": [],
+   "probed": false
+  }
+ ]
+}
