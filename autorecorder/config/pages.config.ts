@@ -28,7 +28,7 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'frontend/package.json', startLine: 11, endLine: 19 },
       { filePath: 'backend/main.py', startLine: 1, endLine: 21 },
-      { filePath: 'frontend/app/api/copilotkit/route.ts', startLine: 1, endLine: 34 },
+      { filePath: 'frontend/app/api/copilotkit/route.ts', startLine: 1, endLine: 51 },
       { filePath: 'frontend/app/layout.tsx', startLine: 1, endLine: 15 },
       { filePath: 'frontend/app/page.tsx', startLine: 1, endLine: 11 },
     ],
@@ -56,7 +56,7 @@ export const PAGES = definePages([
     ideFile: 'frontend/app/human-in-the-loop/page.tsx',
     startLine: 51,
     endLine: 74,
-    extraTabs: [{ filePath: 'frontend/app/api/copilotkit/route.ts', startLine: 21, endLine: 25 }],
+    extraTabs: [{ filePath: 'frontend/app/api/copilotkit/route.ts', startLine: 31, endLine: 34 }],
     prompt: 'Please book an intro call with the sales team to discuss pricing.',
   },
   {

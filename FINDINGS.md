@@ -150,6 +150,5 @@ Stack: `@copilotkit/react-core` / `@copilotkit/runtime` 1.90.0 (CI installs npm 
 - #100 Adopt from A2UI: `Airport` and `Arrow` React components are never shown (only the A2UI "Before" definitions).
 - #101 Components as Tools: Code tab `page.tsx` imports `PieChart`/`pieChartPropsSchema` from `./pie-chart` and `useSuggestions` from `./suggestions`; no tab shows either file (the tabs are `gen_ui_tool_based.py`, `page.tsx`, `bar-chart.tsx`, `route.ts`).
 - #102 [Components and surfaces](https://docs.copilotkit.ai/google-antigravity/generative-ui/components) (also Surfaces, Standard catalog, State and actions, Theming): the new React Native links go to `/google-antigravity/react-native`, a 404 (added 2026-11-12).
-- #106 [Standard catalog](https://docs.copilotkit.ai/google-antigravity/generative-ui/components/standard-catalog): the sidebar lists a page per component (Box, Column, Row, Table, Chart …), and every one of them is a 404.
 
 ## Build-only (`tsc` / `next build`; `npm run dev` runs fine)

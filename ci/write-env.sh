@@ -12,3 +12,9 @@ printf 'AGENT_URL=http://localhost:8231\n' > frontend/.env.local
 if [ -n "${CPK_INTELLIGENCE_API_KEY:-}" ]; then printf 'CPK_INTELLIGENCE_API_KEY=%s\n' "$CPK_INTELLIGENCE_API_KEY" >> frontend/.env.local; fi
 # CHANGED: Voice page transcription key (doc: OPENAI_TRANSCRIPTION_API_KEY), from the OpenAI key.
 printf 'OPENAI_TRANSCRIPTION_API_KEY=%s\n' "${OPENAI_API_KEY:-}" >> frontend/.env.local
+# CHANGED: agents/_common.py defaults its workspace and save dir under /data, which a CI runner can't create;
+# its own env overrides point them at /tmp.
+printf 'ANTIGRAVITY_WORKSPACE=/tmp/antigravity/ws\nANTIGRAVITY_SAVE_DIR=/tmp/antigravity/sessions\n' >> backend/.env
+mkdir -p /tmp/antigravity/ws /tmp/antigravity/sessions
+# CHANGED: the doc's main.py hardcodes workspaces=["/srv/agents/w1"]; /srv needs root on Linux.
+sudo mkdir -p /srv/agents/w1 && sudo chown -R "$(id -un)" /srv/agents
