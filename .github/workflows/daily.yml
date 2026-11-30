@@ -279,6 +279,7 @@ jobs:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       CPK_INTELLIGENCE_API_KEY: ${{ secrets.CPK_INTELLIGENCE_API_KEY }}
     steps:
@@ -362,7 +363,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8231/agent/health 8232/docs 8233/docs 8234/docs 3230/; do
+          for hp in 8231/health 8232/docs 8233/docs 8234/docs 8235/docs 8236/docs 3230/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -436,6 +437,7 @@ jobs:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       CPK_INTELLIGENCE_API_KEY: ${{ secrets.CPK_INTELLIGENCE_API_KEY }}
     steps:
@@ -519,7 +521,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8231/agent/health 8232/docs 8233/docs 8234/docs 3230/; do
+          for hp in 8231/health 8232/docs 8233/docs 8234/docs 8235/docs 8236/docs 3230/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -607,6 +609,7 @@ jobs:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       CPK_INTELLIGENCE_API_KEY: ${{ secrets.CPK_INTELLIGENCE_API_KEY }}
     steps:
@@ -690,7 +693,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8231/agent/health 8232/docs 8233/docs 8234/docs 3230/; do
+          for hp in 8231/health 8232/docs 8233/docs 8234/docs 8235/docs 8236/docs 3230/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10

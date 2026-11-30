@@ -19,16 +19,19 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **3230**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
+  - **3230**: frontend (Next.js; Copilot Runtime at /api/copilotkit*)
   - **8231**: quickstart agent (backend/main.py)
-  - **8232**: page agents group A: chat, look and feel, threads, frontend tools
-  - **8233**: page agents group B: generative UI
-  - **8234**: page agents group C: shared state, HITL, WebMCP, sub-agents
-- Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
+  - **8232**: Shared State agent (backend/shared_state_main.py; also Render agent state)
+  - **8233**: Sub-agents supervisor (backend/subagents_main.py)
+  - **8234**: Tool Call Rendering agent (backend/tool_rendering_main.py)
+  - **8235**: A2UI / JSON Render / Hashbrown / Open Generative UI agents (backend/r5_main.py)
+  - **8236**: Components as Tools, Agent Read-Only Context, Reasoning agents (backend/r6_main.py)
+- Keys: `GEMINI_API_KEY`, `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - No Gemini key yet: Antigravity runs only on Gemini, so agent pages fail until a GOOGLE_API_KEY / GEMINI_API_KEY secret is added; not filmed until then.
-- Guide pages' agent names are registered in `frontend/harness/agents-{a,b,c}.ts` (no doc step registers them).
 - `npm run dev` never type-checks: TS errors are build-only findings.
 - The doc's port 8000 is overridden with `--port` and its own `AGENT_URL`.
+- Guide pages' agents are registered in `frontend/app/api/copilotkit*/route.ts`.
+- Env files: backend/.env (GEMINI_API_KEY, ANTIGRAVITY_WORKSPACE, ANTIGRAVITY_SAVE_DIR), frontend env (CPK_INTELLIGENCE_API_KEY, OPENAI_API_KEY for Voice transcription).
 - Start everything: `bash start-all.sh`. Recorder: `autorecorder/` (`npm run record -- --pages=<id>`, `doctor`); `autorecorder/core/` is generated, never edited here.
 - `assignment.json` is the single record per page: status, findings, and for a working page its clip.
 
